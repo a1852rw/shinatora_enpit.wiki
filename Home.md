@@ -17,5 +17,8 @@ Wikiトップページに今回の方針を書き込んでいきます。
 https://github.com/a1852rw/shinatora_enpit/blob/master/SinatraWebApplication.pdf
 (このファイルは必要に応じて更新したものと入れ替える)
 
-Travs CIのURL
+Travs CIのURL  
 https://travis-ci.org/a1852rw/shinatora_enpit
+
+HerokuのURL
+https://git.heroku.com/shinatora-enpit-a1852rw.git　　
