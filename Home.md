@@ -13,8 +13,8 @@ Wikiトップページに今回の方針を書き込んでいきます。
 - 連絡にはSlackを使用する
 
 【アプリ完成予定】
-- 完成予定品については添付ファイルを参照する
-https://github.com/a1852rw/shinatora_enpit/blob/master/SinatraWebApplication.pdf
+- 完成予定品については添付ファイルを参照する  
+https://github.com/a1852rw/shinatora_enpit/blob/master/SinatraWebApplication.pdf  
 (このファイルは必要に応じて更新したものと入れ替える)
 
 Travs CIのURL  
