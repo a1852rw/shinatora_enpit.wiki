@@ -21,7 +21,7 @@ Travs CIのURL
 https://travis-ci.org/a1852rw/shinatora_enpit
 
 HerokuのURL  
-https://git.heroku.com/shinatora-enpit-a1852rw.git  
+https://shinatora-enpit-a1852rw.herokuapp.com/
   
 Git-Hubの更新情報を確認できるアプリ見つけました。  
 ForkHub for GitHub  
