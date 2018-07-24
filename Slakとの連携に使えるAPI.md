@@ -1,5 +1,5 @@
-Slackとの連携に使えるAPIなどをまとめました。設定すると更新情報などがSlackに投稿されます。　　
-　　
+Slackとの連携に使えるAPIなどをまとめました。設定すると更新情報などがSlackに投稿されます。  
+  
 ■Travis CI  
 https://aiitalphateam.slack.com/apps/A0F81FP4N-travis-ci?next_id=0  
   
