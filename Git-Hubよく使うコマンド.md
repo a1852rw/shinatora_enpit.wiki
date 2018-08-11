@@ -50,10 +50,35 @@ git commit -m "何がしかのコメント"
 ~~~
 git push -u origin 作業しているブランチ名
 ~~~
-例：git push -u orizin a1852rw_20180811  
+例：git push -u origin a1852rw_20180811  
 マージの作業はGit-HUbのサイト上で行います。プルリクエストを作成しグループメンバーのレビューを受けた上でマージを実行するよう手順を定めていました。  
 これはGit-Hub上の設定で全員に強制します。詳しくはWikiページ「ツールの設定 使い方など」を参照してください。([Wiki Page Link](https://github.com/a1852rw/shinatora_enpit/wiki/%E3%83%84%E3%83%BC%E3%83%AB%E3%81%AE%E8%A8%AD%E5%AE%9A-%E4%BD%BF%E3%81%84%E6%96%B9%E3%81%AA%E3%81%A9))
   
     
 ### ■作業終了時に使うコマンド  
-### ■参考URL  
+作業終了後はブランチを「master」に戻しグループメンバーの変更内容をローカルリポジトリに反映します。  
+  
+ブランチを「master」に戻します。この作業を忘れると次回以降の作業で意図しないブランチで作業するミスを犯す可能性があります。    
+~~~
+git checkout master
+~~~
+  
+ブランチを「master」に戻した後、ローカルリポジトリにグループメンバーの変更内容を反映します。  
+~~~
+git pull
+~~~  
+
+shinatora-enpitでは使い終わったブランチの削除は行いません。  
+これにより変更の履歴が失われず変更管理を適切に行うことができます。  
+  
+  
+### ■参考ページ
+■Git-Hub演習手順説明ページ  
+https://github.com/ychubachi/github_practice/blob/master/docs/github_practice.org
+  
+■[git] 基本操作（clone、add、commit、pushなど）を覚えて、開発出来るようになる  
+https://www.yoheim.net/blog.php?q=20140104
+
+
+
+
