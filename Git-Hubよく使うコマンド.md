@@ -78,7 +78,12 @@ https://github.com/ychubachi/github_practice/blob/master/docs/github_practice.or
   
 ■[git] 基本操作（clone、add、commit、pushなど）を覚えて、開発出来るようになる  
 https://www.yoheim.net/blog.php?q=20140104
-
-
+  
+■Git/GitHub演習（全2〜4回）に掲載されているスライド
+コラボレイティブ開発特論：Git/GitHub演習ページ  
+https://github.com/ychubachi/github_practice  
+  
+スライドダウンロードURL  
+https://github.com/ychubachi/github_practice/raw/master/docs/github_practice.slide.pdf  
 
 
